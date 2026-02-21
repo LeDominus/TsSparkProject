@@ -1,0 +1,11 @@
+pyspark
+fastparquet 
+
+scikit-learn
+lightgbm
+pandas
+numpy
+
+matplotlib
+seaborn
+
